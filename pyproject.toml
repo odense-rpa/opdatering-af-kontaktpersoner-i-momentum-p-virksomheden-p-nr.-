@@ -1,7 +1,7 @@
 [project]
-name = "process-template"
-version = "0.2.0"
-description = "Add your description here"
+name = "opdatering-af-kontaktpersoner-i-momentum-paa-virksomhedens-p-nr"
+version = "0.3.0"
+description = "Opdatering af kontaktpersoner i Momentum på virksomhedens p-nummer"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [

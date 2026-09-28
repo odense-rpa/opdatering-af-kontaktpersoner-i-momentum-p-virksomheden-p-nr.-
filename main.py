@@ -31,6 +31,12 @@ async def populate_queue(workqueue: Workqueue):
         if isinstance(k, dict) and k.get('contactRoleCode') != "057CBDC6-155E-45F8-BE9A-6E10A7C63906"
     ]
 
+    # Fjern alle kontaktpersoner, hvor "kontakttelefon" indgår i displayName:
+    filtered_kontaktpersoner = [
+        k for k in filtered_kontaktpersoner
+        if isinstance(k, dict) and "kontakttelefon" not in k.get('displayName', '').lower()
+    ]
+
     # Loop alle filterede kontaktpersoner og check om displayName også findes i sagsbehandlere
     for kontaktperson in filtered_kontaktpersoner:
         if isinstance(kontaktperson, dict):

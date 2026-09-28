@@ -7,10 +7,11 @@ Robotten deaktiverer kontaktpersoner i Momentum for en given virksomhed ved at f
 1. Henter listen over sagsbehandlere (sagsbehandlere) for virksomheden med UUID `4224e7fb-40c9-409c-938e-8aae62d5d753` fra Momentum.
 2. Henter listen over kontaktpersoner (kontaktpersoner) for samme virksomhed fra Momentum.
 3. Filtrerer kontaktpersoner med kontaktrollekoden `057CBDC6-155E-45F8-BE9A-6E10A7C63906` (sagsbehandler-rollen) fra.
-4. Filtrerer yderligere kontaktpersoner fra, hvis navn matcher en sagsbehandlers visningsnavn.
-5. Tilføjer de resterende kontaktpersoner (navn og ID) til arbejdskøen.
-6. Deaktiverer statussen for hver kontaktperson i Momentum via API'et.
-7. Registrerer hvert afsluttet arbejdselement i ODK Tracker mod SQL Server.
+4. Filtrerer yderligere kontaktpersoner fra, hvis "kontakttelefon" indgår i deres visningsnavn.
+5. Filtrerer yderligere kontaktpersoner fra, hvis navn matcher en sagsbehandlers visningsnavn.
+6. Tilføjer de resterende kontaktpersoner (navn og ID) til arbejdskøen.
+7. Deaktiverer statussen for hver kontaktperson i Momentum via API'et.
+8. Registrerer hvert afsluttet arbejdselement i ODK Tracker mod SQL Server.
 
 ## Forudsætninger
 
